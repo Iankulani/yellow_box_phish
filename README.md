@@ -2,7 +2,7 @@
 
 
 
-<img width="910" height="824" alt="yellow" src="https://github.com/user-attachments/assets/1af87c58-d97f-417a-b7e1-f625fce1f397" />
+<img width="360" height="360" alt="yellow" src="https://github.com/user-attachments/assets/1af87c58-d97f-417a-b7e1-f625fce1f397" />
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/yellow_box_phish?style=for-the-badge&logo=github)](https://github.com/Iankulani/yellow_box_phish/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/yellow_box_phish?style=for-the-badge&logo=github)](https://github.com/Iankulani/yellow_box_phish/network)
@@ -212,6 +212,6 @@ cd yellow_box_phish
 python yellow_box_phish.py
 ```
 
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/yellow_box_phish&type=Date)](https://star-history.com/#Iankulani/yellow_box_phish&Date)
